@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TradeLens — Chart Workbench</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <div class="brand-name">TradeLens</div>
+            <div class="brand-sub">Open chart workbench</div>
+          </div>
+        </div>
+        <div class="topbar-status">
+          <span id="feed-badge" class="badge badge-muted">feed…</span>
+          <span id="conn-badge" class="badge badge-ok">local</span>
+        </div>
+      </header>
+
+      <main class="layout">
+        <aside class="panel watchlist" id="watchlist">
+          <div class="panel-title">Watchlist</div>
+          <div class="watchlist-body" id="watchlist-body"></div>
+        </aside>
+
+        <section class="center">
+          <div class="toolbar" id="toolbar"></div>
+          <div class="chart-wrap">
+            <div id="chart" class="chart"></div>
+            <div id="chart-overlay-hint" class="chart-hint"></div>
+          </div>
+        </section>
+
+        <aside class="panel sidebar">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="desk" type="button">Desk</button>
+            <button class="tab" data-tab="brief" type="button">Brief</button>
+            <button class="tab" data-tab="agents" type="button">Agents</button>
+          </div>
+          <div class="tab-panels">
+            <div class="tab-panel active" id="panel-desk"></div>
+            <div class="tab-panel" id="panel-brief"></div>
+            <div class="tab-panel" id="panel-agents"></div>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        <span>TradeLens · MIT</span>
+        <span class="sep">·</span>
+        <span
+          >Charts by
+          <a
+            href="https://github.com/tradingview/lightweight-charts"
+            target="_blank"
+            rel="noopener"
+            >Lightweight Charts</a
+          >
+          (TradingView, Apache-2.0)</span
+        >
+        <span class="sep">·</span>
+        <span>No orders · Not trading advice</span>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
